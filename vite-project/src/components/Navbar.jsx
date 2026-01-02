@@ -10,7 +10,7 @@ function Navbar() {
     <nav className="bg-white shadow-md">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <div className="flex-shrink-0">
+          <div className="shrink-0">
             <Link to="/" className="text-xl font-bold text-gray-800">Kani Villas</Link>
           </div>
           <div className="hidden md:flex space-x-8">
