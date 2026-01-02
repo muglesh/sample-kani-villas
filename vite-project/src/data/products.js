@@ -1,33 +1,33 @@
 export const products = [
   {
     id: 1,
-    name: "Aluminium Pressure Cooker",
+    name: "Handi Kalam",
     price: "₹3,499",
-    image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop&q=80",
-    description: "High-quality aluminium pressure cooker perfect for fast and efficient cooking. Durable construction with safety features.",
-    features: ["Safety valve", "Aluminium body", "Easy to clean", "Heat resistant handles"],
+    image: "/images/Handi Kalam.png",
+    description: "Traditional handi kalam perfect for authentic cooking. Durable construction with excellent heat retention.",
+    features: ["Traditional design", "Aluminium body", "Easy to clean", "Heat resistant handles"],
     availableSizes: ["3L", "5L", "7L", "10L"],
-    category: "Pressure Cookers"
+    category: "Traditional Cookware"
   },
   {
     id: 2,
-    name: "Non-Stick Frying Pan",
+    name: "Parippu Chatti",
     price: "₹2,299",
-    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&h=400&fit=crop&q=80",
-    description: "Premium non-stick frying pan with aluminium base for even heat distribution.",
-    features: ["Non-stick coating", "Heat resistant handle", "Dishwasher safe", "Scratch resistant"],
-    availableSizes: ["20cm", "24cm", "28cm", "32cm"],
-    category: "Frying Pans"
+    image: "/images/Parippu chatti.png",
+    description: "Specialized parippu chatti for cooking dal and lentils to perfection.",
+    features: ["Deep design", "Heat resistant handle", "Dishwasher safe", "Scratch resistant"],
+    availableSizes: ["1L", "2L", "3L", "4L"],
+    category: "Cooking Pots"
   },
   {
     id: 3,
-    name: "Aluminium Cookware Set",
+    name: "Vaikom Kalam",
     price: "₹6,899",
-    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=600&h=400&fit=crop&q=80",
-    description: "Complete cookware set for all your kitchen needs. Includes multiple pots and pans.",
-    features: ["7-piece set", "Various sizes", "Lightweight", "Professional grade"],
-    availableSizes: ["Small Set (5 pieces)", "Medium Set (7 pieces)", "Large Set (10 pieces)"],
-    category: "Cookware Sets"
+    image: "/images/Vaikom Kalam.png",
+    description: "Premium Vaikom kalam for traditional Kerala cooking. Excellent for rice and curries.",
+    features: ["Traditional Kerala design", "Various sizes", "Lightweight", "Professional grade"],
+    availableSizes: ["Small", "Medium", "Large", "Extra Large"],
+    category: "Traditional Cookware"
   },
   {
     id: 4,

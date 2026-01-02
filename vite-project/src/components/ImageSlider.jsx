@@ -14,8 +14,8 @@ function ImageSlider({ images, className = "" }) {
     <div className={`relative overflow-hidden ${className}`}>
       <img 
         src={images[currentImage]} 
-        alt="Slide" 
-        className="w-full h-full object-cover transition-opacity duration-500"
+        alt="Product" 
+        className="w-full h-full object-contain bg-gray-50 transition-opacity duration-500"
       />
     </div>
   )

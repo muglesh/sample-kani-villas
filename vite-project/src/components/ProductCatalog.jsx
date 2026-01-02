@@ -14,7 +14,7 @@ function ProductCatalog() {
             <img 
               src={product.image} 
               alt={product.name}
-              className="w-full h-32 object-cover"
+              className="w-full h-36 object-contain bg-gray-50"
             />
             <div className="p-3">
               <h3 className="text-sm font-semibold text-gray-900 mb-1">{product.name}</h3>

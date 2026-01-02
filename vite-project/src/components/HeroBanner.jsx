@@ -1,11 +1,8 @@
 import ImageSlider from './ImageSlider'
+import { products } from '../data/products'
 
 function HeroBanner() {
-  const images = [
-    'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop&q=80',
-    'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&h=400&fit=crop&q=80',
-    'https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=600&h=400&fit=crop&q=80'
-  ]
+  const images = products.slice(0, 3).map(product => product.image)
 
   return (
     <div className="flex flex-col md:flex-row items-center bg-white rounded-lg shadow-lg overflow-hidden mb-8 min-h-96">
