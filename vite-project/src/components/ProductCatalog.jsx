@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 function ProductCatalog() {
   const products = [
     {
@@ -46,7 +48,7 @@ function ProductCatalog() {
       </div>
       <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {products.map((product) => (
-          <div key={product.id} className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+          <Link key={product.id} to={`/product/${product.id}`} className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow">
             <img 
               src={product.image} 
               alt={product.name}
@@ -56,7 +58,7 @@ function ProductCatalog() {
               <h3 className="text-sm font-semibold text-gray-900 mb-1">{product.name}</h3>
               <p className="text-lg font-bold text-blue-600">{product.price}</p>
             </div>
-          </div>
+          </Link>
         ))}
       </div>
     </div>
