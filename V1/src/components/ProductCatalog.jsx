@@ -3,10 +3,13 @@ import { products } from '../data/products'
 
 function ProductCatalog() {
   return (
-    <div className="py-12">
+    <div id="products-section" className="py-12">
       <div className="text-center mb-8">
         <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Products</h2>
         <p className="text-gray-600">Premium aluminium kitchenware for your home</p>
+        <div className="mt-4 text-sm text-gray-500">
+          Showing {products.length} products
+        </div>
       </div>
       <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {products.map((product) => (

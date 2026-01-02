@@ -11,7 +11,7 @@ function Contact() {
           <div className="space-y-4">
             <div>
               <p className="font-semibold text-gray-900">📧 Email:</p>
-              <p className="text-gray-600">info@kanivillas.com</p>
+              <p className="text-gray-600">info@aadhialuminium.com</p>
             </div>
             <div>
               <p className="font-semibold text-gray-900">📱 Phone:</p>
